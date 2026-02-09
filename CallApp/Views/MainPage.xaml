@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CallApp.Views.MainPage"
+             Title="CallApp">
+  <ScrollView>
+    <VerticalStackLayout Spacing="20" Padding="24">
+      <Label Text="CallApp" FontSize="28" FontAttributes="Bold" />
+      <Label Text="Peer-to-peer calling and messaging powered by Firebase." FontSize="14" />
+
+      <Frame BackgroundColor="{StaticResource Surface}" CornerRadius="16" Padding="16">
+        <VerticalStackLayout Spacing="12">
+          <Label Text="Phone Number Sign In" FontSize="18" FontAttributes="Bold" />
+          <Label Text="Verify with SMS and create a secure session backed by Firebase Auth." FontSize="12" />
+          <Button Text="Start Phone Verification" Command="{Binding StartPhoneAuthCommand}" />
+        </VerticalStackLayout>
+      </Frame>
+
+      <Frame BackgroundColor="{StaticResource Surface}" CornerRadius="16" Padding="16">
+        <VerticalStackLayout Spacing="12">
+          <Label Text="Contacts" FontSize="18" FontAttributes="Bold" />
+          <Label Text="Pick a contact from the device address book to start a call." FontSize="12" />
+          <Button Text="Choose Contact" Command="{Binding PickContactCommand}" />
+        </VerticalStackLayout>
+      </Frame>
+
+      <Frame BackgroundColor="{StaticResource Surface}" CornerRadius="16" Padding="16">
+        <VerticalStackLayout Spacing="12">
+          <Label Text="Peer-to-Peer Calls" FontSize="18" FontAttributes="Bold" />
+          <Label Text="Initiate audio or video sessions using WebRTC." FontSize="12" />
+          <Button Text="Start Audio Call" Command="{Binding StartAudioCallCommand}" />
+          <Button Text="Start Video Call" Command="{Binding StartVideoCallCommand}" />
+        </VerticalStackLayout>
+      </Frame>
+
+      <Frame BackgroundColor="{StaticResource Surface}" CornerRadius="16" Padding="16">
+        <VerticalStackLayout Spacing="12">
+          <Label Text="Media Sharing" FontSize="18" FontAttributes="Bold" />
+          <Label Text="Share images, audio, and video with automatic retry." FontSize="12" />
+          <Button Text="Share Media" Command="{Binding ShareMediaCommand}" />
+        </VerticalStackLayout>
+      </Frame>
+    </VerticalStackLayout>
+  </ScrollView>
+</ContentPage>
